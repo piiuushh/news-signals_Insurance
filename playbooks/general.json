@@ -1,0 +1,71 @@
+{
+  "name": "General B2B",
+  "description": "Default playbook: what each corporate event usually means for any team selling to companies (SaaS, services, staffing, finance, benefits).",
+  "triggers": {
+    "IPO_DRHP": {
+      "offer": "Compliance, reporting, governance and investor-readiness",
+      "buyer": "CFO / Company Secretary",
+      "why_now": "Pre-listing companies are buying governance, reporting and compliance capability on a fixed deadline. Reach finance before the issue opens."
+    },
+    "FUNDING": {
+      "offer": "Scale-up tooling, hiring, vendor upgrades",
+      "buyer": "Founder / CFO / functional heads",
+      "why_now": "Fresh capital unlocks budget for hiring, tools and vendors over the next one or two quarters."
+    },
+    "MA": {
+      "offer": "Integration: systems, people, processes, contracts",
+      "buyer": "CFO / Integration lead",
+      "why_now": "Two companies are about to merge systems, vendors and policies. Every contract on both sides is up for review."
+    },
+    "LEADERSHIP_HR": {
+      "offer": "People programmes: benefits, HR tech, hiring",
+      "buyer": "CHRO / CPO",
+      "why_now": "A new HR head reviews vendors and programmes in their first 100 days."
+    },
+    "LEADERSHIP_FIN": {
+      "offer": "Finance stack, cost programmes, vendor consolidation",
+      "buyer": "CFO",
+      "why_now": "A new CFO reviews spend, vendors and the finance stack in their first 100 days."
+    },
+    "LEADERSHIP_RISK": {
+      "offer": "Risk, legal, compliance and security programmes",
+      "buyer": "Head of Risk / Legal / Compliance",
+      "why_now": "A new risk or legal head re-examines the control environment and the vendors behind it."
+    },
+    "HIRING_EXPANSION": {
+      "offer": "Seat-based products, onboarding, workplace services",
+      "buyer": "CHRO / Site head",
+      "why_now": "Headcount is growing. Anything priced per employee or per seat grows with it."
+    },
+    "CAPEX_PROJECT": {
+      "offer": "Project services, equipment, financing, site operations",
+      "buyer": "CFO / Projects head",
+      "why_now": "A new plant or project means procurement for construction now and operations later."
+    },
+    "TENDER_WIN": {
+      "offer": "Delivery capacity, guarantees, subcontracting",
+      "buyer": "CFO / Contracts head",
+      "why_now": "A contract win needs delivery capacity and supporting services quickly."
+    },
+    "INCIDENT": {
+      "offer": "Recovery, resilience, security, continuity",
+      "buyer": "Head of Risk / Operations",
+      "why_now": "A recent incident puts resilience on the agenda. Lead with help, not a pitch."
+    },
+    "REGULATORY": {
+      "offer": "Compliance, legal and audit support",
+      "buyer": "Legal / Compliance head",
+      "why_now": "Regulatory action forces spend on compliance and remediation."
+    },
+    "GCC_SETUP": {
+      "offer": "Greenfield setup: workspace, hiring, IT, benefits",
+      "buyer": "Site head / CHRO",
+      "why_now": "A new capability centre is buying everything from scratch, from day one."
+    },
+    "RESTRUCTURING": {
+      "offer": "Cost optimisation, renegotiation, transition services",
+      "buyer": "CFO / CHRO",
+      "why_now": "Restructuring reopens existing contracts for renegotiation."
+    }
+  }
+}

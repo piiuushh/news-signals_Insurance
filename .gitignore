@@ -1,0 +1,13 @@
+# engine state and outputs
+data/
+*.xlsx
+tests/_smoke_test_output.xlsx
+
+# credentials: never commit a service-account key
+service_account.json
+*credentials*.json
+*-key.json
+
+__pycache__/
+.venv/
+.env

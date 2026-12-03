@@ -1,0 +1,32 @@
+{
+  "name": "Corporate insurance",
+  "description": "Example vertical playbook: maps each trigger to the commercial insurance lines it usually opens.",
+  "triggers": {
+    "IPO_DRHP": {"offer": "D&O (upsize), POSI, E&O", "buyer": "CFO / Company Secretary",
+      "why_now": "Pre-listing D&O and POSI cover is time-critical. Reach the CFO or Company Secretary before the issue opens."},
+    "FUNDING": {"offer": "D&O, group health upgrade, Cyber", "buyer": "CFO / CHRO",
+      "why_now": "Fresh capital means hiring and board scrutiny. Pitch a group health upgrade, D&O and Cyber."},
+    "MA": {"offer": "D&O run-off, benefits harmonisation, property", "buyer": "CFO / Head of Risk",
+      "why_now": "Deal integration: harmonise employee benefits, arrange D&O run-off and align property cover across the combined entity."},
+    "LEADERSHIP_HR": {"offer": "Group health / term / accident review", "buyer": "CHRO / CPO",
+      "why_now": "A new HR head reviews benefits and brokers in the first 100 days."},
+    "LEADERSHIP_FIN": {"offer": "Liability programme review, D&O", "buyer": "CFO",
+      "why_now": "A new CFO reviews liability cover and the broker panel."},
+    "LEADERSHIP_RISK": {"offer": "General liability, D&O, Cyber, property", "buyer": "Head of Risk / Legal / EHS",
+      "why_now": "A new risk or legal head re-examines the risk programme."},
+    "HIRING_EXPANSION": {"offer": "Group health / accident / term for new headcount", "buyer": "CHRO",
+      "why_now": "More employees need cover."},
+    "CAPEX_PROJECT": {"offer": "Contractor's all-risk, then property and surety", "buyer": "CFO / Projects head",
+      "why_now": "A new plant needs construction cover now, then operational property cover."},
+    "TENDER_WIN": {"offer": "Surety (bid / performance), liability, workmen", "buyer": "CFO / Contracts head",
+      "why_now": "A contract win usually needs performance surety and site liability cover."},
+    "INCIDENT": {"offer": "Property, Cyber, liability limits review", "buyer": "Head of Risk / EHS",
+      "why_now": "Recent loss event. Review limits. Lead with support, not a sales pitch."},
+    "REGULATORY": {"offer": "D&O, professional indemnity", "buyer": "Legal / Compliance head",
+      "why_now": "Regulatory action raises D&O and professional indemnity exposure."},
+    "GCC_SETUP": {"offer": "Greenfield employee benefits", "buyer": "CHRO / Site head",
+      "why_now": "A greenfield centre needs group health, term and accident cover from day one."},
+    "RESTRUCTURING": {"offer": "Benefits renegotiation, D&O", "buyer": "CHRO / CFO",
+      "why_now": "Workforce changes: renegotiate benefits and review D&O."}
+  }
+}
